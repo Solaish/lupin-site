@@ -1,0 +1,116 @@
+body {
+  background-color: black;
+}
+
+/*colors
+yellow ffb000
+orange fe6100
+magenta dc267f
+purple-blue 785ef0
+light blue 648fff
+*/
+
+/* fonts */
+
+h1 {
+  color: white;
+}
+
+p {
+  /*font-family: calibri;*/
+  font-family: monospace;
+  font-size: 2em;
+  text-align: center;
+  color: #dc267f;
+}
+
+a {
+font-size: 1.75em;
+font-family: monospace;
+/*font-family: calibri;*/
+
+}
+
+/* images */
+
+img.title {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+img.lupin {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 95%;
+}
+
+img.tour {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 40%;
+}
+
+/*navbar*/
+
+div.navbar {
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  background-color: #fe6100;
+  margin-left: auto;
+  margin-right: auto;
+  width: 95%;
+  display: flex;
+  justify-content: center;
+  align-items: center
+}
+
+a.navbar {
+  float: left;
+  display: block;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+}
+
+a.navbar:hover {
+  background-color: #ffb000;
+  color: #000000;
+}
+
+/* dropdown */
+
+div.menu {
+
+}
+
+button.menu {
+
+}
+
+div.menu-link {
+
+}
+
+/* vids */
+iframe.vid {
+display: block;
+margin-left: auto;
+margin-right: auto;
+}
+
+/*video links*/
+a.video {
+/*font-family: calibri;*/
+text-decoration: none;
+display: block;
+text-align: center;
+}
+
+a.video:visited {
+color: blue;
+}
