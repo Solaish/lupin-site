@@ -43,7 +43,7 @@ img.lupin {
   display: block;
   margin-left: auto;
   margin-right: auto;
-  width: 95%;
+  width: 100%;
 }
 
 img.tour {
@@ -62,7 +62,7 @@ div.navbar {
   background-color: #fe6100;
   margin-left: auto;
   margin-right: auto;
-  width: 95%;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center
